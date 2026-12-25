@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: ankhbayar27/order-multiagent
+        image: ankhbayar27/order-multiagent:97c6450371e26cba1da5686bfa870b0824530aca
         imagePullPolicy: Always
 
         ports:
